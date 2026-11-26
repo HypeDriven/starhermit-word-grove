@@ -42,7 +42,7 @@
     "native/render.ts": {"sha256": "174a7a8a08e48526c13eff361dbef7b0782146d7db4cf15d376a42c73ea9d84a", "size": 49409},
     "native/screens.ts": {"sha256": "77967baed57c84d9d516238d15e09c82b06c05394122538a01b052c5a146287b", "size": 36465},
     "native/style.ts": {"sha256": "ccfe2581b17bac990811ce86f069caa20163fc9789ff64bd387147fe84468b9c", "size": 2831},
-    "publication.json": {"sha256": "7292224b79d6c0871d56562620aff0c0999d69e4ab257a08e9ccbbfe72498613", "size": 4110},
+    "publication.json": {"sha256": "5d54a38a39644a738fa2b10b3da4473358ce91c12b62a1f6ea81fc84373972a9", "size": 4110},
     "score-script.js": {"sha256": "4133359e8234cac920651c89f79485aa401cdca970720662e50150de4431f600", "size": 2487},
     "sfx/achievement-unlock.opus": {"sha256": "17d4e174d6e7226b3f1876040ce9a70589cc9f2a1de7a7bdd84fb6ac2ac4d765", "size": 28821},
     "sfx/bonus-word.opus": {"sha256": "0c99706f50e647fe8be8f6a182cb6c4ca2b6b56b953a398b2b6db7c9b27058f0", "size": 28874},
