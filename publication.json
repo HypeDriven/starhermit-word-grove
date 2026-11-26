@@ -12,7 +12,7 @@
     "metadataSource": "starhermit.txt",
     "createdAt": "2026-09-01T09:43:00.100922+00:00",
     "coverArtSource": "manifest",
-    "coverArtUpdatedAt": "2026-11-26T16:17:14.343357+00:00",
+    "coverArtUpdatedAt": "2026-11-26T23:02:30.931999+00:00",
     "submittedByUserId": "2712e04e-461b-4d23-81ae-e40b429128a8",
     "submittedByUsername": "starhermit",
     "hosting": {
@@ -22,9 +22,9 @@
       "pinnedCommitSha": null,
       "deployedCommitSha": null,
       "deployError": null,
-      "deployedAt": "2026-11-26T16:17:14.331139+00:00",
+      "deployedAt": "2026-11-26T23:02:30.921631+00:00",
       "externalLaunchUrl": null,
-      "engineVersion": "1.50.0",
+      "engineVersion": "1.51.0",
       "deployWarning": null
     },
     "description": "Connect letters around a wheel to discover words and fill a compact crossword grid.",
@@ -36,19 +36,19 @@
     "links": [],
     "isDisabled": false
   },
-  "publishedAt": "2026-11-26T16:17:13.655Z",
-  "sourceCommit": "cf29817abf724af413d5b4de05a06863f8c6df4c",
-  "bytesReceived": 2105527,
-  "archiveSha256": "c47c2457cb1f69c222c3864ddc205cecd3a155a3a44bdfaa47cc3476a45b6645",
+  "publishedAt": "2026-11-26T23:02:31.267Z",
+  "sourceCommit": "87e998fffbe88b4036a1ff133ea4f90202fbcf2b",
+  "bytesReceived": 2105544,
+  "archiveSha256": "b9b5f6be52bae1ddec0cd03fa1f6e09cfadd4d65c09a423e7054d8645e6f2b88",
   "indexSha256": "69f4ca9b5c10de7ada68fda658e16e05d69c27d1bf2f3c1c0234bb181c011f15",
   "result": {
     "clientPublished": true,
     "serverImageLoaded": false,
     "imageDigest": null,
-    "bytesReceived": 2105527,
+    "bytesReceived": 2105544,
     "mode": "replace",
     "filesRemoved": 0,
-    "engineVersion": "1.50.0",
+    "engineVersion": "1.51.0",
     "deployWarning": null
   },
   "liveVerification": {
