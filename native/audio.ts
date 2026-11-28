@@ -109,7 +109,6 @@ export function loadSfx(): void {
   for (const name of new Set(Object.values(SAMPLES))) {
     loadClip(`sfx/${name}.opus`).then((c) => { clips.set(name, c); }, (e: unknown) => console.warn(`sfx ${name}: ${e instanceof Error ? e.message : String(e)}`));
   }
-  renderMusic().then((c) => { music = c; }, (e: unknown) => console.warn(`audio: ${String(e)}`));
 }
 
 const ambClips = new Map<string, AudioClip | null>(); // null: rendering (or failed)
@@ -138,7 +137,17 @@ export function intensity(v: number): void {
 }
 
 /** Each frame: the loop voices once the mixer runs. */
+let __bedsStarted = false;
+function startBeds(): void {
+  if (__bedsStarted) return;
+  __bedsStarted = true;
+  void (async () => {
+    renderMusic().then((c) => { music = c; }, (e: unknown) => console.warn(`audio: ${String(e)}`));
+  })();
+}
+
 export function update(): void {
+  startBeds();
   if (context.state !== "running") return;
   if (ambWant) {
     const clip = ambClips.get(ambWant);
